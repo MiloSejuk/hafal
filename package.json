@@ -1,0 +1,19 @@
+{
+  "name": "hafal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env.development.local server.js",
+    "start": "node --env-file=.env.development.local server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5",
+    "express": "^5.2.1",
+    "serve": "^14.2.4"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1115.0",
+    "@aws-sdk/s3-request-presigner": "^3.1115.0"
+  }
+}
